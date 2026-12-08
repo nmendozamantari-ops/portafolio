@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nicole | Análisis de datos y BI</title>
+<meta name="description" content="Portafolio de Nicole, estudiante de Ingeniería de Sistemas enfocado en análisis de datos y Business Intelligence.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="bg"></div>
+<!--
+  CADA SECCION ES UN BLOQUE section.sec
+  data-title  nombre en los puntos laterales
+  data-theme  light o dark (color del texto)
+  data-bg     color de fondo, nombre de una variable de tokens.css
+  El fondo cambia solo con el scroll hacia el color de la seccion que llega.
+-->
+<section class="sec hero" id="inicio" data-title="Inicio" data-theme="light" data-bg="--white">
+  <div>
+    <p class="mono accent" id="query"></p>
+    <h1 class="name" id="name" aria-label="Nicole"></h1>
+    <p class="role" id="role"></p>
+    <p class="mono hint">Mueve el mouse y baja. Sigue el flujo de los datos.</p>
+  </div>
+  <div class="photo"><span>Pon tu foto en assets/foto.png</span><b class="tag mono">fila 1 de 1</b><img src="assets/foto.png" alt="Foto de perfil" onerror="this.remove()"></div>
+  <div class="ticker" aria-hidden="true"><div class="trk" id="trk"></div></div>
+</section>
+
+<section class="sec" id="sobre-mi" data-title="Sobre mí" data-theme="light" data-bg="--pink-soft">
+  <h2 data-reveal>Sobre mí</h2>
+  <div class="about">
+    <div><p class="lead" data-reveal id="about"></p><div class="facts" id="facts" data-reveal></div></div>
+    <div class="term" data-reveal><div id="out" aria-live="polite"></div><label class="mono">&gt; <input id="cmd" autocomplete="off" spellcheck="false" placeholder="escribe hola"></label></div>
+  </div>
+</section>
+
+<section class="sec scene" id="tecnologias" data-title="Tecnologías" data-theme="dark" data-bg="--black">
+  <h2 data-reveal>Carga de datos</h2>
+  <div class="stage">
+    <div class="panel src"><h3 class="mono">SQL Server</h3><div id="rows"></div></div>
+    <div class="pipe" id="pipe"></div>
+    <div class="panel bi"><h3 class="mono">Power BI</h3><div class="chart" id="chart"></div><div class="kpis"><b id="kpi">0</b><span class="mono">tecnologías cargadas</span></div></div>
+  </div>
+  <p class="mono etl" id="etl">ETL 0%</p>
+  <div class="log mono" id="log"></div>
+</section>
+
+<section class="sec" id="proyectos" data-title="Proyectos" data-theme="light" data-bg="--pink-soft">
+  <h2 data-reveal>Proyectos</h2>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="sec contact" id="contacto" data-title="Contacto" data-theme="dark" data-bg="--black">
+  <h2 data-reveal>Hablemos</h2>
+  <button class="refresh" id="refresh"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg>Refresh</button>
+  <div class="term mini mono" id="clog"></div>
+  <div class="links" id="links"></div>
+  <button class="up mono" id="up">Volver al inicio</button>
+  <form class="compose mono" id="compose" autocomplete="off">
+    <div class="cp-bar"><i></i><i></i><i></i><span>mensajes.sql</span></div>
+    <p>INSERT INTO mensajes<br>(nombre, texto) VALUES (</p>
+    <input id="cpn" placeholder="'tu nombre'" aria-label="Tu nombre">
+    <textarea id="cpt" rows="4" placeholder="'escribe tu mensaje'" aria-label="Tu mensaje"></textarea>
+    <p>);</p>
+    <button type="submit" class="cp-go">Ejecutar</button>
+    <div class="cp-out" id="cpo" aria-live="polite"></div>
+  </form>
+</section>
+
+<nav class="dots" id="dots" aria-label="Secciones"><div class="bar"><i id="prog"></i></div></nav>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Draggable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+/* TODA LA PALETA VIVE AQUI. Cambia estos valores y cambia todo el sitio. */
+:root{
+  --black:#111111;
+  --white:#ffffff;
+  --pink:#F6C3D8;      /* rosa de fichas y botones */
+  --pink-soft:#FDEAF2; /* rosa de fondo */
+  --accent:#B0125B;    /* fucsia para detalles pequeños */
+  --font-display:'Space Grotesk',system-ui,sans-serif;
+  --font-round:'Fredoka',system-ui,sans-serif;
+  --font-mono:'JetBrains Mono',ui-monospace,monospace;
+  --radius:24px;
+  --dur:.5s;
+}
