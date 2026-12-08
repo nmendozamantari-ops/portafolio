@@ -4,8 +4,8 @@ Usa GSAP, ScrollTrigger, Draggable y Lenis desde CDN, por eso necesita internet 
 
 DONDE CAMBIAR CADA COSA
 Colores y tipografías en css/tokens.css. Cambias un valor y se actualiza todo el sitio.
-Textos, tecnologías, proyectos, contacto y comandos de la terminal en js/data.js.
-Las tecnologías llevan un level de 0 a 100 que define la altura de su barra en Power BI. Los valores iniciales son de ejemplo, ajústalos.
+Textos, apellidos, tabla de Sobre mí, tecnologías, proyectos, contacto y comandos de la terminal en js/data.js.
+Cada tecnología lleva name, kind y logo. El logo puede ser un enlace o un archivo local en assets/logos. Si no carga se muestran las iniciales.
 Foto en assets/foto.png y CV en assets/cv.pdf.
 
 COMO AGREGAR UNA SECCION NUEVA
